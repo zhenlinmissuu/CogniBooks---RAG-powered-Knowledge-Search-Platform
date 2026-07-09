@@ -1,4 +1,4 @@
-# CogniBooks - RAG-Powered Knowledge Search Platform
+# CogniBooks - Knowledge Search Platform
 
 > ⚠️ **Work in Progress:**
 > Dự án hiện tại đang trong quá trình tích cực phát triển và hoàn thiện các tính năng nâng cao. Một số thành phần hệ thống hoặc tài liệu hướng dẫn có thể thay đổi trong các phiên bản cập nhật tiếp theo.
@@ -74,8 +74,8 @@ Hệ thống được thiết kế chia làm hai phân hệ độc lập:
 
 1. **Clone repository và truy cập thư mục dự án:**
    ```bash
-   git clone <repository_url>
-   cd "CogniBooks - RAG powered Knowledge Search Platform"
+   git clone https://github.com/zhenlinmissuu/CogniBooks---Knowledge-Search-Platform.git
+   cd CogniBooks---Knowledge-Search-Platform
    ```
 
 2. **Cấu hình môi trường:**
