@@ -1,0 +1,13 @@
+fastapi[standard]
+uvicorn[standard]
+elasticsearch>=8.0.0,<9.0.0
+langchain
+langchain-text-splitters
+requests
+types-requests
+psycopg2-binary
+sqlalchemy
+python-dotenv
+google-genai
+asyncpg
+aiosqlite
