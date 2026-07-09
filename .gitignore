@@ -5,3 +5,4 @@ data/
 documents/
 pyrefly.toml
 .vscode/
+pyproject.toml
